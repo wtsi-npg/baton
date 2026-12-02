@@ -21,7 +21,7 @@
 #ifndef _BATON_ERROR_H
 #define _BATON_ERROR_H
 
-#define MAX_ERROR_MESSAGE_LEN 1024
+#define MAX_ERROR_MESSAGE_LEN 2048
 
 #include <stddef.h>
 
